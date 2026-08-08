@@ -86,6 +86,7 @@ I practiced cloning a GitHub repository and explored a collection of reusable n8
 
 ## Day 03 Artifacts
 
+- [Day 03 internship report](Day-03/Report/Day-03%20Report.docx)
 - [n8n lead-management workflow](Day-03/n8n/Lead%20Managment.json)
 - [Postman collection](Day-03/Postman/MATalogics%20Internship%20Collection.postman_collection.json)
 - [Postman environment](Day-03/Postman/MATalogics%20Internship.postman_environment.json)
@@ -95,7 +96,6 @@ I practiced cloning a GitHub repository and explored a collection of reusable n8
 - [n8n workflow screenshots](Day-03/n8n/Workflow%20Screenshots/)
 - [GitHub learning artifacts](Day-03/GitHub/)
 
-> **Note:** `Day-03 Report.docx` is currently empty, so it is not included as a completed deliverable.
 
 ## Key Takeaway
 
