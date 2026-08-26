@@ -1,0 +1,147 @@
+{
+  "name": "slack_integration_understandings",
+  "nodes": [
+    {
+      "parameters": {
+        "trigger": [
+          "message",
+          "any_event"
+        ],
+        "channelId": {
+          "__rl": true,
+          "value": "C0BR6KRJX3J",
+          "mode": "list",
+          "cachedResultName": "client-updates"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.slackTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        -48
+      ],
+      "id": "3085728a-38c8-4e3a-8eb9-0f834419c4b5",
+      "name": "Slack Trigger",
+      "webhookId": "fd91d6f2-fc77-428a-8da0-cbbdc3ff053b",
+      "credentials": {
+        "slackApi": {
+          "id": "8QaS7iW4SYHQQFqz",
+          "name": "Slack account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "select": "channel",
+        "channelId": {
+          "__rl": true,
+          "value": "C0BR6KRJX3J",
+          "mode": "list",
+          "cachedResultName": "client-updates"
+        },
+        "text": "={{ $json.output }}",
+        "otherOptions": {}
+      },
+      "type": "n8n-nodes-base.slack",
+      "typeVersion": 2.5,
+      "position": [
+        576,
+        -48
+      ],
+      "id": "8775d5a1-88f9-4637-a2f1-283fdab22c9f",
+      "name": "Send a message",
+      "webhookId": "3010a9b3-b48a-4039-a587-8a460eba7357",
+      "credentials": {
+        "slackApi": {
+          "id": "8QaS7iW4SYHQQFqz",
+          "name": "Slack account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "model": "groq/compound",
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatGroq",
+      "typeVersion": 1,
+      "position": [
+        296,
+        184
+      ],
+      "id": "87c39329-dbf4-43fe-9d8e-8ad27c1215a1",
+      "name": "Groq Chat Model",
+      "credentials": {
+        "groqApi": {
+          "id": "E56FEcFSorodBTMa",
+          "name": "Groq account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "={{ $json.blocks[0].elements[0].elements[1].text }}",
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        256,
+        -96
+      ],
+      "id": "d89ffb90-c70e-48a1-b329-b3f73a825f91",
+      "name": "AI Agent"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Slack Trigger": {
+      "main": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Groq Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "AI Agent": {
+      "main": [
+        [
+          {
+            "node": "Send a message",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "a49f113d-7358-4e70-93e4-e7dc52933035",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "80a92578eebbcc4a65702e97edf01522250e2f9134cf096c4ca2b48af839fbd7"
+  },
+  "nodeGroups": [],
+  "id": "jh6ENMxJlHmeYIQ5",
+  "tags": []
+}

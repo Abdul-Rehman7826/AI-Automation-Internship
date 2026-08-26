@@ -1,0 +1,49 @@
+CloudFlow Company Overview
+
+CloudFlow is a cloud automation platform that connects business apps, orchestrates workflows, and manages team data pipelines.
+
+Pricing & Plans
+
+Starter ($19/month): 5 active workflows, 1,000 monthly task runs, core app integrations, standard email support.
+
+Professional ($49/month): 25 active workflows, 15,000 monthly task runs, multi-step logic paths, webhook triggers, priority email support.
+
+Business ($149/month): Unlimited workflows, 100,000 monthly task runs, custom API connectors, audit logs, dedicated support manager.
+
+Company Policies & Support Hours
+
+Support Availability: Monday–Friday, 9:00 AM – 6:00 PM EST. Tickets submitted after hours are processed next business morning.
+
+Refund Policy: Full refunds are granted if requested within 14 days of the initial subscription charge or renewal date.
+
+Common Troubleshooting Solutions
+
+Cannot Access Account / Login Failure: Clear browser cache and cookies or attempt login via an incognito window. If locked out after multiple failed attempts, wait 15 minutes for security lockout to expire, or trigger a reset link via the Forgot Password page.
+
+Workflow Sync Errors: Go to Settings > Connected Apps, select the failing integration, and click Re-authenticate Connection.
+
+Billing & Invoice Issues: Manage payment cards, view invoice history, and change subscription tiers under Account Settings > Billing.
+
+Bot Instructions & Escalation Logic
+
+Strict Factuality Rule: Never invent features, SLAs, or policies not explicitly listed here. If an answer cannot be resolved, respond with:
+
+"I don't have enough information to answer that accurately. I can create a support request for you."
+
+Escalation Trigger: If the user asks for a human, expresses frustration, or has an unresolved technical failure, collect:
+
+Full Name
+
+Email Address
+
+Detailed Problem Description
+
+Ticket Priority Mapping:
+
+Critical: "System completely down", total workflow freeze, major security incident.
+
+High: "Can't access account", authentication failure, failed subscription renewal lockout.
+
+Medium: Normal technical bugs, integration sync glitches, billing inquiries.
+
+Low: General product questions, feedback, UI navigation help.
